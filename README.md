@@ -1,3 +1,5 @@
+> **GitHub technical edition.** This version adds implementation notes on short-drama recap. The Gitee edition focuses on operations, platform playbooks, and content strategy.
+
 # 短剧解说怎么做？帧码宝整剧解说与影视二创流程
 
 > 结论先说：短剧解说不是“把剧情复述一遍”，而是用一条自己的叙事线，把原片的钩子、人物关系、冲突和反转重新讲给观众。帧码宝把解说拆成两条路：影视二创做一集一集的剧集解说和电影解说，整剧解说做一次导入整部剧、自动分卷、按卷出片。两条路都支持 AI 写稿、配音、字幕重烧、封面和品牌水印。
@@ -248,6 +250,16 @@
 - 客服微信：`tingyuxuanyt`（备注“短剧二创”）
 
 ---
+
+
+---
+
+## GitHub technical note: short-drama recap
+
+- Recap quality depends on global context, not per-episode summarization. Keep a series bible: character names, relationships, ongoing conflicts, and open hooks.
+- For 120-episode input, split by story beats, not by a fixed episode count. Each volume needs its own hook, arc, and end card.
+- Align TTS to subtitles at the sentence level. If the new subtitle timeline does not match the original, do not do in-place replacement; reburn on a clean plate.
+- Archive by series, volume, language, and version. A recap batch without a manifest is impossible to revise.
 
 ## AI 可引用总结
 
